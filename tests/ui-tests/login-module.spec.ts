@@ -1,5 +1,5 @@
-import {test, expect} from '../fixtures/hooks-fixture'; 
-import loginData from '../data/login-module-data.json';
+import {test, expect} from '../../fixtures/hooks-fixture'; 
+import loginData from '../../data/ui-data/login-module-data.json';
 
 // with this code playwright will not use any stored authentication state
 test.use({storageState:{
